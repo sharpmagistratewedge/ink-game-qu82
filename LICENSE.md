@@ -1,4 +1,4 @@
-
+Experience ink game like never before with ink game advanced Scripts, the #1 Script. Includes anti-ban and custom skins for unbeatable performance.
 
 
 
